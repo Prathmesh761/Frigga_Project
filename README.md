@@ -1,7 +1,5 @@
 # CampusPulse – Smart Campus Issue Resolution System
 
-**Report. Track. Resolve.**
-
 CampusPulse is a system that manages campus issues and is built with the MERN stack. CampusPulse was created to help students report problems on campus and to allow administrators to manage and resolve these problems easily.
 
 Students frequently encounter problems like Wi‑Fi signals, broken classroom equipment, leaking water pipes and other infrastructure faults. Reporting these problems and finding out whether anyone is working on them can be hard.
@@ -336,4 +334,4 @@ Working on this project gave experience with full‑stack development, REST API 
 
 GitHub: [Prathmesh761](https://github.com/Prathmesh761)
 
-**CampusPulse – Report. Track. Resolve.**
+**CampusPulse**
