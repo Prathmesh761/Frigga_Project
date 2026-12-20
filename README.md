@@ -92,8 +92,6 @@ CampusPulse/
 
 │   │   │   ├── dashboard/
 
-```
-
 │   │   │   └── issues/
 
 │   │   │
@@ -139,6 +137,8 @@ CampusPulse/
 ├──.gitignore
 
 └── README.md
+
+```
 
 ## Database Design
 
@@ -210,9 +210,9 @@ Create a `.env` file inside the `backend` folder.
 
 PORT=8000
 
-MONGO_URI=your_mongodb_connection_string
+MONGO_URI=MY-MONGO_URI
 
-JWT_SECRET=your_secure_jwt_secret
+JWT_SECRET=MY_JWT_KEY
 
 JWT_EXPIRES_IN=7d
 
