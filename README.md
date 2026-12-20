@@ -314,6 +314,22 @@ By bringing students and administrators onto one platform, CampusPulse makes iss
 
 Working on this project gave experience with full‑stack development, REST API integration, MongoDB, authentication, authorization and connecting frontend features with backend operations.
 
+
+##Admin Panel
+<img width="1917" height="970" alt="image" src="https://github.com/user-attachments/assets/f2cbeec8-3499-451b-9981-31f74099be0f" />
+<img width="1917" height="962" alt="image" src="https://github.com/user-attachments/assets/1906bc2b-5129-4e73-9a9b-04e36770394a" />
+
+##User Panel
+<img width="1917" height="973" alt="image" src="https://github.com/user-attachments/assets/a0eb253b-1d7e-4a9d-8826-22f34678d684" />
+<img width="1917" height="968" alt="image" src="https://github.com/user-attachments/assets/010c44d1-b7b9-4003-8471-9ea5ef6dc7f5" />
+<img width="1917" height="972" alt="image" src="https://github.com/user-attachments/assets/a7d604fd-738e-482c-b81e-be52cde3e7dc" />
+<img width="1915" height="967" alt="image" src="https://github.com/user-attachments/assets/930c1ea8-00ab-4fe7-97b9-a3eda0cd4634" />
+
+##Mongo-DB Collections
+<img width="1912" height="1015" alt="image" src="https://github.com/user-attachments/assets/2a0dc1df-13b8-4682-ac40-be049611663e" />
+<img width="1917" height="986" alt="image" src="https://github.com/user-attachments/assets/3097ffde-9fe9-4996-9072-47d07ef4558c" />
+<img width="1917" height="1008" alt="image" src="https://github.com/user-attachments/assets/eb8d8ffa-437f-4ff0-ad9a-b08efdf2a19f" />
+
 ## Author
 
 **Prathmesh Dhone**
